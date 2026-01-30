@@ -1,15 +1,15 @@
-# C# CRUD Application - Women Management System
+﻿# C# CRUD Application - Women Management System
 
 A Windows Forms application built with .NET 9 that provides full CRUD (Create, Read, Update, Delete) operations for managing women's contact information through a REST API.
 
 ## Features
 
-- ? **Create** - Add new women records
-- ? **Read** - View all women in a list with details
-- ? **Update** - Edit existing women records
-- ? **Delete** - Remove women records with confirmation
-- ??? **Profile Pictures** - Automatically displays profile images from randomuser.me API
-- ?? **Data Binding** - Real-time UI updates with BindingList
+- **Create** - Add new women records
+- **Read** - View all women in a list with details
+- **Update** - Edit existing women records
+- **Delete** - Remove women records with confirmation
+- **Profile Pictures** - Automatically displays profile images from randomuser.me API
+- **Data Binding** - Real-time UI updates with BindingList
 
 ## Technology Stack
 
@@ -24,13 +24,13 @@ A Windows Forms application built with .NET 9 that provides full CRUD (Create, R
 
 ```
 Boros_backend/
-??? Models/
-?   ??? Womens.cs          # Data model with JSON serialization
-??? Form1.cs               # Main form logic (CRUD operations)
-??? Form1.Designer.cs      # UI designer code
-??? Program.cs             # Application entry point
-??? Properties/
-    ??? Settings.settings  # Application settings (API key)
+├── Models/
+│   └── Womens.cs          # Data model with JSON serialization
+├── Form1.cs               # Main form logic (CRUD operations)
+├── Form1.Designer.cs      # UI designer code
+├── Program.cs             # Application entry point
+└── Properties/
+    └── Settings.settings  # Application settings (API key)
 ```
 
 ## Configuration
